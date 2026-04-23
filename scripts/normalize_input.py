@@ -1,15 +1,9 @@
 #! /usr/bin/env python
-"""
-normalize_input.py {INFILE}
-"""
-
 import numpy as np
 import scipy
-import sys
 
 # read in data
-#infilename = "20260416_TestExperiment01_Plate01_QubitHS.csv"
-infilename = sys.argv[1]
+infilename = "20260416_TestExperiment01_Plate01_QubitHS.csv"
 infile = open(infilename, 'r').readlines()
 data = [x.strip().split(',') for x in infile[1:]]
 data = [[x[0],float(x[1])] for x in data]
@@ -51,7 +45,7 @@ data = list(zip(well, conc, int_dil_wells))
 # subject to the constraint vs + vd > 6
 # and other bounds on variables
 # to solve for the minimum volume of sample > 1uL to build the intermediate step
-def int_dil_calc(x,min_vol=1.0,max_vol=6.0,max_dna=10.0,max_well=50.0,min_conc=1.6):
+def dil_calc(x,min_vol=1.0,max_vol=6.0,max_dna=10.0,max_well=50.0,min_conc=1.6):
     max_conc = max_dna/min_vol
     # objective function
     def objective(x):
@@ -68,7 +62,7 @@ def int_dil_calc(x,min_vol=1.0,max_vol=6.0,max_dna=10.0,max_well=50.0,min_conc=1
     return list(popt)
 
 # solve all intermediate dilutions
-int_dil_dict = dict([[y[0], int_dil_calc(y[1])] for y in [x for x in data if x[2]]])
+int_dil_dict = dict([[y[0], dil_calc(y[1])] for y in [x for x in data if x[2]]])
 
 # now calculate all dilution parameters
 final_dil = []
@@ -85,9 +79,14 @@ for x in data:
         final_source_plate = dil_plate_pos 
     samp_vol = min(illum_final_vol, illum_max_dna/conc)
     dil_vol = illum_final_vol - samp_vol
+    final_conc = samp_vol*conc/illum_final_vol
+    if dil_vol < samp_min_vol:
+        samp_vol = 6.0
+        dil_vol = 0.0
+        final_conc = conc
     final_dil.append([well, final_source_plate, samp_vol, conc, 
                       illum_plate_pos, dil_vol, 
-                      samp_vol*conc/illum_final_vol, intermed,
+                      final_conc, intermed,
                       warn])
 
 # Illumina input stats
