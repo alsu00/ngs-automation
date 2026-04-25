@@ -80,7 +80,7 @@ Press the `▶` button to read the samples plate. The sample concentration will 
 
 Use the `biotek-to-csv` script to convert the Biotek output to CSV format. The script strips Windows carriage returns and can accept a filename or `stdin` as input.
 
-```
+```bash
 scripts/biotek-to-csv SAMPLE_Test2_PLATE1_QubitHS.txt \
   > SAMPLE_Test2_PLATE1_QubitHS.csv
 ```
