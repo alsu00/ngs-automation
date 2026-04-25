@@ -27,7 +27,7 @@ Other consumables
 
 Don't forget to make additional volume to account for dead space in the 60mL and 1.5mL containers. 
 
-1. Prepare at least 11,000 uL of 199:1 Qubit HS buffer:dye solution (10,945 uL buffer:55 uL dye). Excess can be stored in the black Hamilton 60uL reservoirs, at 4C. Recommendation is to make 50,000 uL (49750 uL buffer:250 uL dye) at once. Imprecision can be tolerated since new standard curves are generated each time.
+1. Prepare at least 11,000 uL of 199:1 Qubit HS buffer:dye solution (10,945 uL buffer:55 uL dye). Excess can be stored in the black Hamilton 60uL reservoirs, at 4C. Recommendation is to make 50,000 uL (49,750 uL buffer:250 uL dye) at once. Imprecision can be tolerated since new standard curves are generated each time.
 2. Aliquot at least 30 uL of Qubit HS standard 0 (0 ng/uL) and 30 uL of Qubit HS standard 1 (10 ng/uL) into two separate 1.5 mL LoBind tubes. This can be stored indefinitely at 4C so filling the tubes is recommended.
 
 ## Protocol
@@ -49,7 +49,7 @@ Run the program and transfer the [`std plate`] to the plate reader.
 
 ### 1b. [Plate reader] Measure the standards
 
-Open the `ngs-automation/qubit-HS-96/agilent-biotek/Biotek-protocol_QubitHS-96.prt` protocol on the BioTek software. Press the `▶` button to read the standards plate. The plate reader will shake the plate for 30 seconds before performing the reading.
+Open the `qubit-HS-96/agilent-biotek/Biotek-protocol_QubitHS-96.prt` protocol on the BioTek software. Press the `▶` button to read the standards plate. The plate reader will shake the plate for 30 seconds before performing the reading.
 
 Once the standards reading is done, you will be prompted to save the experiment. Name the file according to...
 
@@ -74,7 +74,13 @@ Run the program and transfer the [`std plate`] to the plate reader.
 
 ### 2b. [Plate reader] Measure the samples
 
-Press the `▶` button to read the samples plate. The sample concentration will be stored as `conc_adj`. Next, use the export button to save the concentrations to a `.txt` file.
+Press the `▶` button to read the samples plate. The sample concentration will be stored as `conc_adj`. Next, use the export button to save the concentrations to a [experiment naming scheme]`.txt` file.
+
+### 3. Convert the output to a usable .csv
+
+Use the `biotek-to-csv` script to convert the Biotek output to CSV format. The script strips Windows carriage returns and can accept a filename or `stdin` as input.
+
+`scripts/biotek-to-csv SAMPLE_Test2_PLATE1_QubitHS.txt > SAMPLE_Test2_PLATE1_QubitHS.csv`
 
 ### Extra
 Deck markdown template
