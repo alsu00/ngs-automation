@@ -19,14 +19,14 @@ Hamilton Microlab Prep materials
 
 Other consumables
 - (1) Corning Axygen full skirt nonsterile PCR plate (CAT#: PCT-96-FS-C)
-- (2) Corning 96-well flat bottom polystyrene plate (CAT#: 3915)
+- (2) Corning Costar 96-well flat bottom polystyrene plate (CAT#: 3915)
 - (1) Qubit dsDNA HS, 500 assay kit (CAT#: Q32854)
 - (2) 1.5 mL Eppendorf DNA LoBind microcentrifuge tubes (CAT#: 5414203)
 
 ## Setup
 
-1. Prepare at least 11,000 uL of 199:1 Qubit HS buffer:dye solution (10,945 uL buffer:55 uL dye). Excess can be stored in the black Hamilton 60uL reservoirs, in the refrigerator. Recommendation is to make 50,000 uL (49750 uL buffer:250 uL dye) at once. Imprecision can be tolerated since new standard curves are generated each time.
-2. Aliquot at least 30 uL of Qubit HS standard 0 (0 ng/uL) and 30 uL of Qubit HS standard 1 (10 ng/uL) into two separate 1.5 mL LoBind tubes.
+1. Prepare at least 11,000 uL of 199:1 Qubit HS buffer:dye solution (10,945 uL buffer:55 uL dye). Excess can be stored in the black Hamilton 60uL reservoirs, at 4C. Recommendation is to make 50,000 uL (49750 uL buffer:250 uL dye) at once. Imprecision can be tolerated since new standard curves are generated each time.
+2. Aliquot at least 30 uL of Qubit HS standard 0 (0 ng/uL) and 30 uL of Qubit HS standard 1 (10 ng/uL) into two separate 1.5 mL LoBind tubes. This can be stored indefinitely at 4C so filling the tubes is recommended.
 
 ## Protocol
 
@@ -36,10 +36,10 @@ Deck configuration:
 
 | Pos 1-4 | Pos 5-8 |
 |---------| ---------
-|1        |5 
-|2        |6
-|3        |7
-|4        |8
+|1 HHS [empty] |5 [empty]
+|2 [1.5mL carrier] Qubit HS STD 1 [1A], STD 2 [1B] |6 [tips] 300 uL conductive
+|3 [dilution plate] Axygen PCR |7 [tips] 50 uL conductive
+|4 [assay plate] Costar flat bottom |8 [reagents] 60 uL troughs, 10mM Tris [1], Qubit HS [5]
 
 ### 1b. [Plate reader] Measure the standards
 
