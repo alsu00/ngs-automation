@@ -1,0 +1,13 @@
+#! /bin/bash
+
+# either input file or stdin
+
+input="${1:-/dev/stdin}"
+
+cat ${input} \
+  | tr -d '\r' \
+  | grep "^Well,\|conc_adj," \
+  | sed 's/,$//' \
+  | sed 's/,/ /g' \
+  | rs -Tng0 \
+  | awk '{OFS=","}{print $1,$2}'
