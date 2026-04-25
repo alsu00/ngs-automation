@@ -59,6 +59,8 @@ Do not exit the program and proceed to the next step.
 
 ### 2a. [ML Prep] Make the samples plate
 
+`[PLATE_QUBIT] 01 - Prepare Standards`
+
 This workflow prepares a sample assay plate at a 99 uL Qubit HS: 1 ul sample ratio.
 
 Deck configuration:
@@ -73,6 +75,8 @@ Deck configuration:
 Run the program and transfer the [`std plate`] to the plate reader.
 
 ### 2b. [Plate reader] Measure the samples
+
+`[PLATE_QUBIT] 02 - Aliquot Samples`
 
 Press the `▶` button to read the samples plate. The sample concentration will be stored as `conc_adj`. Next, use the export button to save the concentrations to a [experiment naming scheme]`.txt` file.
 
