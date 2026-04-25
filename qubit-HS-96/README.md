@@ -25,6 +25,8 @@ Other consumables
 
 ## Setup
 
+Don't forget to make additional volume to account for dead space in the 60mL and 1.5mL containers. 
+
 1. Prepare at least 11,000 uL of 199:1 Qubit HS buffer:dye solution (10,945 uL buffer:55 uL dye). Excess can be stored in the black Hamilton 60uL reservoirs, at 4C. Recommendation is to make 50,000 uL (49750 uL buffer:250 uL dye) at once. Imprecision can be tolerated since new standard curves are generated each time.
 2. Aliquot at least 30 uL of Qubit HS standard 0 (0 ng/uL) and 30 uL of Qubit HS standard 1 (10 ng/uL) into two separate 1.5 mL LoBind tubes. This can be stored indefinitely at 4C so filling the tubes is recommended.
 
@@ -32,26 +34,53 @@ Other consumables
 
 ### 1a. [ML Prep] Make the standards plate
 
+This workflow performs 1:1 serial dilutions to obtain a sequence of 8 concentrations for building a standard curve. In ng/uL: `10.0, 5.0, 2.5, 1.25, 0.625, 0.3125, 0.15625, 0.0`. Since 5 uL of standards is used to build the standard curve and 1 uL is used for the sample assay, this corresponds to the following sample concentrations, in ng/uL: `50.0, 25.0, 12.5, 6.25, 3.125, 1.5625, 0.78125, 0.0`.
+
 Deck configuration:
 
 | Pos 1-4 | Pos 5-8 |
 |---------| ---------
-|1 HHS [empty] |5 [empty]
-|2 [1.5mL carrier] Qubit HS <br> STD 1 [1A], STD 2 [1B] |6 [tips] 300 uL conductive
-|3 [dilution plate] Axygen PCR |7 [tips] 50 uL conductive
-|4 [assay plate] Costar flat bottom |8 [reagents] 60 uL troughs <br> 10mM Tris [1], Qubit HS [5]
+|**1** HHS [`empty`] |**5** [`empty`]
+|**2** [`1.5mL carrier`] Qubit HS <br> STD 1 [`1A`], STD 2 [`1B`] |**6** [`tips`] 300 uL conductive
+|**3** [`dilution plate`] Axygen PCR |**7** [`tips`] 50 uL conductive
+|**4** [`std plate`] Costar flat bottom |**8** [`reagents`] 60 uL troughs <br> 10mM Tris [`1`], Qubit HS [`5`]
+
+Run the program and transfer the [`std plate`] to the plate reader.
 
 ### 1b. [Plate reader] Measure the standards
 
+Open the `ngs-automation/qubit-HS-96/agilent-biotek/Biotek-protocol_QubitHS-96.prt` protocol on the BioTek software. Press the `▶` button to read the standards plate. The plate reader will shake the plate for 30 seconds before performing the reading.
+
+Once the standards reading is done, you will be prompted to save the experiment. Name the file according to...
+
+[experiment naming scheme]
+
+Do not exit the program and proceed to the next step.
+
 ### 2a. [ML Prep] Make the samples plate
+
+This workflow prepares a sample assay plate at a 99 uL Qubit HS: 1 ul sample ratio.
 
 Deck configuration:
 
 | Pos 1-4 | Pos 5-8 |
 |---------| ---------
-|1        |5 
-|2        |6
-|3        |7
-|4        |8
+|**1** HHS [`empty`] |**5** [`empty`]
+|**2** [`empty`] |**6** [`tips`] 300 uL conductive
+|**3** [`sample plate`] samples in LoBind plate |**7** [`tips`] 50 uL conductive
+|**4** [`assay plate`] Costar flat bottom |**8** [`reagents`] 60 uL troughs <br> 10mM Tris [`1`], Qubit HS [`5`]
+
+Run the program and transfer the [`std plate`] to the plate reader.
 
 ### 2b. [Plate reader] Measure the samples
+
+Press the `▶` button to read the samples plate. The sample concentration will be stored as `conc_adj`. Next, use the export button to save the concentrations to a `.txt` file.
+
+### Extra
+Deck markdown template
+| Pos 1-4 | Pos 5-8 |
+|---------| ---------
+|**1** HHS [`empty`] |**5** 
+|**2**        |**6**
+|**3**        |**7**
+|**4**        |**8**
