@@ -37,9 +37,9 @@ Deck configuration:
 | Pos 1-4 | Pos 5-8 |
 |---------| ---------
 |1 HHS [empty] |5 [empty]
-|2 [1.5mL carrier] Qubit HS STD 1 [1A], STD 2 [1B] |6 [tips] 300 uL conductive
+|2 [1.5mL carrier] Qubit HS \\ STD 1 [1A], STD 2 [1B] |6 [tips] 300 uL conductive
 |3 [dilution plate] Axygen PCR |7 [tips] 50 uL conductive
-|4 [assay plate] Costar flat bottom |8 [reagents] 60 uL troughs, 10mM Tris [1], Qubit HS [5]
+|4 [assay plate] Costar flat bottom |8 [reagents] 60 uL troughs \\ 10mM Tris [1], Qubit HS [5]
 
 ### 1b. [Plate reader] Measure the standards
 
