@@ -1,9 +1,10 @@
 #! /usr/bin/env python
 import numpy as np
 import scipy
+import sys
 
 # read in data
-infilename = "20260416_TestExperiment01_Plate01_QubitHS.csv"
+infilename = sys.argv[1]
 infile = open(infilename, 'r').readlines()
 data = [x.strip().split(',') for x in infile[1:]]
 data = [[x[0],float(x[1])] for x in data]
@@ -14,7 +15,7 @@ samp_stats_file = '{}_stats.csv'.format(samp_name)
 int_samp_file = '{}_intSamp.csv'.format(samp_name)
 int_dil_file = '{}_intDil.csv'.format(samp_name)
 final_samp_file = '{}_finalSamp.csv'.format(samp_name)
-final_dil_file = '{}_finalSamp.csv'.format(samp_name)
+final_dil_file = '{}_finalDil.csv'.format(samp_name)
 
 # plate positions
 dil_plate_pos = 2        # empty plate for dilutions
