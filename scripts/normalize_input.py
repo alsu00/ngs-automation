@@ -11,10 +11,10 @@ data = [[x[0],float(x[1])] for x in data]
 # output files
 samp_name = infilename.strip('.csv')
 samp_stats_file = '{}_stats.csv'.format(samp_name)
-int_samp_file = 'intSamp_{}.csv'.format(samp_name)
-int_dil_file = 'intDil_{}.csv'.format(samp_name)
-final_samp_file = 'finalSamp_{}.csv'.format(samp_name)
-final_dil_file = 'finalDil_{}.csv'.format(samp_name)
+int_samp_file = '{}_intSamp.csv'.format(samp_name)
+int_dil_file = '{}_intDil.csv'.format(samp_name)
+final_samp_file = '{}_finalSamp.csv'.format(samp_name)
+final_dil_file = '{}_finalSamp.csv'.format(samp_name)
 
 # plate positions
 dil_plate_pos = 2        # empty plate for dilutions
