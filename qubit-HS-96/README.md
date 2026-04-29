@@ -8,9 +8,7 @@ This protocol performs the Qubit High Sensitivity assay in 96-well plate format.
 - Extracted gDNA in 96-well PCR plates, code: `YYYY-PROJECT-##-DNA`
 
 ## Output
-- Plate Qubit readings in `.txt` format
-- Normalization hit picking files for the Hamilton ML Prep: `*_intDil.csv`, `*_intSamp.csv`, `*_finalDil.csv`, `*_finalSamp.csv`
-- Normalization summary file `*_stats.csv`
+- Plate Qubit readings in `{PLATE}.txt` and `{PLATE}.csv` formats
 
 ## Equipment and consumables
 

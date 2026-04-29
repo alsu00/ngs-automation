@@ -11,7 +11,7 @@ data = [[x[0],float(x[1])] for x in data]
 
 # output files
 samp_name = infilename.strip('.csv')
-samp_stats_file = '{}_stats.csv'.format(samp_name)
+samp_stats_file = '{}_poolStats.csv'.format(samp_name)
 int_samp_file = '{}_intSamp.csv'.format(samp_name)
 int_dil_file = '{}_intDil.csv'.format(samp_name)
 final_samp_file = '{}_finalSamp.csv'.format(samp_name)
