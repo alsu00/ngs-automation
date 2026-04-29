@@ -2,7 +2,15 @@
 
 This protocol performs the Qubit High Sensitivity assay in 96-well plate format. It uses half the amount of reagents as a standard Qubit assay and the range of quantification is 0-50 ng/uL. The analysis is performed with the aid of a Hamilton Microlab Prep liquid handling robot.
 
+## Input
+
 **DNA samples must be in Eppendorf TwinTec LoBind PCR plates (CAT#: E0030129512)**
+- Extracted gDNA in 96-well PCR plates
+
+## Key output
+- Plate Qubit readings in `.txt` format
+- Normalization hit picking files for the Hamilton ML Prep: `*_intDil.csv`, `*_intSamp.csv`, `*_finalDil.csv`, `*_finalSamp.csv`
+- Normalization summary file `*_stats.csv`
 
 ## Equipment and consumables
 
