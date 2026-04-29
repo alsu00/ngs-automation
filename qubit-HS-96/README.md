@@ -5,9 +5,9 @@ This protocol performs the Qubit High Sensitivity assay in 96-well plate format.
 ## Input
 
 **DNA samples must be in Eppendorf TwinTec LoBind PCR plates (CAT#: E0030129512)**
-- Extracted gDNA in 96-well PCR plates
+- Extracted gDNA in 96-well PCR plates, code: `YYYY-PROJECT-##-DNA`
 
-## Key output
+## Output
 - Plate Qubit readings in `.txt` format
 - Normalization hit picking files for the Hamilton ML Prep: `*_intDil.csv`, `*_intSamp.csv`, `*_finalDil.csv`, `*_finalSamp.csv`
 - Normalization summary file `*_stats.csv`
@@ -95,12 +95,3 @@ Use the `biotek-to-csv` script to convert the Biotek output to CSV format. The s
 plate="20260424_2026-HDGP-01-DNA_QubitHS.csv" 
 scripts/biotek-to-csv ${plate} > $(echo ${plate} | sed -e 's/\.txt$/.csv/')
 ```
-
-### Extra
-Deck markdown template
-| Pos 1-4 | Pos 5-8 |
-|---------| ---------
-|**1** HHS [`empty`] |**5** 
-|**2**        |**6**
-|**3**        |**7**
-|**4**        |**8**
