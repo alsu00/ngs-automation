@@ -46,10 +46,10 @@ Deck configuration:
 
 | Pos 1-4 | Pos 5-8 |
 |---------| ---------
-|**1** HHS [`empty`] |**5** [`empty`]
-|**2** [`1.5mL carrier`] Qubit HS <br> STD 1 [`1A`], STD 2 [`1B`] |**6** [`tips`] 300 uL conductive
-|**3** [`dilution plate`] Axygen PCR |**7** [`tips`] 50 uL conductive
-|**4** [`std plate`] Costar flat bottom |**8** [`reagents`] 60 uL troughs <br> 10mM Tris [`1`], Qubit HS [`5`]
+|**1** [`HHS`] empty |**5** [`empty`]
+|**2** [`1.5mL rack`] Qubit HS STD 1 [`1A`], STD 2 [`1B`] |**6** [`tips`] 300 uL
+|**3** [`dilution plate`] Axygen PCR |**7** [`tips`] 50 uL
+|**4** [`std plate`] Costar flat bottom |**8** [`60mL rack`] 10mM Tris [`1`], Qubit HS [`5`]
 
 Run the program and transfer the [`std plate`] to the plate reader.
 
@@ -74,7 +74,7 @@ Deck configuration:
 |**1** HHS [`empty`] |**5** [`empty`]
 |**2** [`empty`] |**6** [`tips`] 300 uL conductive
 |**3** [`sample plate`] samples in LoBind plate |**7** [`tips`] 50 uL conductive
-|**4** [`assay plate`] Costar flat bottom |**8** [`reagents`] 60 uL troughs <br> 10mM Tris [`1`], Qubit HS [`5`]
+|**4** [`assay plate`] Costar flat bottom |**8** [`60 mL rack`] 10mM Tris [`1`], Qubit HS [`5`]
 
 Run the program and transfer the [`std plate`] to the plate reader.
 
