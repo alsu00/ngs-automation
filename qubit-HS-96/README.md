@@ -51,9 +51,7 @@ Run the program and transfer the [`std plate`] to the plate reader.
 
 Open the `qubit-HS-96/agilent-biotek/Biotek-protocol_QubitHS-96.prt` protocol on the BioTek software. Press the `▶` button to read the standards plate. The plate reader will shake the plate for 30 seconds before performing the reading.
 
-Once the standards reading is done, you will be prompted to save the experiment. Name the file according to...
-
-[experiment naming scheme]
+Once the standards reading is done, you will be prompted to save the experiment. Name the file following the format: `{YYYYMMDD}_{PLATEID}_QubitHS.txt`
 
 Do not exit the program and proceed to the next step.
 
@@ -85,8 +83,9 @@ Press the `▶` button to read the samples plate. The sample concentration will 
 Use the `biotek-to-csv` script to convert the Biotek output to CSV format. The script strips Windows carriage returns and can accept a filename or `stdin` as input.
 
 ```bash
-scripts/biotek-to-csv SAMPLE_Test2_PLATE1_QubitHS.txt \
-  > SAMPLE_Test2_PLATE1_QubitHS.csv
+# plate naming format: {YYYYMMDD}_{PLATEID}_QubitHS.txt
+plate="20260424_2026-HDGP-01-DNA_QubitHS.csv" 
+scripts/biotek-to-csv ${plate} > $(echo ${plate} | sed -e 's/\.txt$/.csv/')
 ```
 
 ### Extra
