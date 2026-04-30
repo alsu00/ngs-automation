@@ -144,7 +144,7 @@ Deck configuration:
 | **1** [`HHS`] | **5** [`tips`] 300 uL |
 | **2** [`magnet`] | **6** [`tips`] 50 uL |
 | **3** [`dist plate`] Axygen PCR | **7** [`PCR plate`] barcode primers |
-| **4** [`samples`] Samples in TWB | **8** [`1.5uL rack`] TWB in [`5A`] |
+| **4** [`samples`] Samples in TWB | **8** [`1.5uL rack`] PCRMM in [`5A`] |
 
 By hand:
 
