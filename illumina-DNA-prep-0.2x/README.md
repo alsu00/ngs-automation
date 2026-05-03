@@ -23,7 +23,7 @@ At microliter volumes, evaporation is an issue. Make sure that samples are promp
 Hamilton Microlab Prep materials
 
 - (multiple) 300 uL tips filter non-sterile conductive (CAT#: 235903)
-- (multiple) 50 uL tips filter non-sterile conductive (CAT#: 235948)
+- (1-2) 50 uL tips filter non-sterile conductive (CAT#: 235948)
 - (1) 60 uL reservoir carrier (CAT#: 6600700-01)
 - (4) 60 uL reservoir (CAT#: 56604-02)
 - (1) 15 mL falcon tube carrier
@@ -78,9 +78,11 @@ Deck configuration:
 
 By hand:
 
-- Seal sample plate
-- Put samples in thermocycler, run the `Tagment` program
-- Briefly and gently spin down samples
+- Remove [`dist plate`] from deck
+- Pipette 4uL of TMM from [`dist plate`] Column `1` to each well of [`samples`], pipette 10× to mix.
+- Seal [`samples`]
+- Put [`samples`] in thermocycler, run the `Tagment` program
+- Briefly and gently spin down [`samples`]
 
 ### Step 3. Tagment stop
 
@@ -101,9 +103,11 @@ Deck configuration:
 
 By hand:
 
+- Remove [`sample`] and [`dist plate`] from deck
+- Pipette 2uL of TSB from `COL 2` of [`dist plate`] into each well of [`sample`]. Pipette >10× to mix.
 - Seal sample plate
 - Put samples in thermocycler, run the `Tagment Stop` program
-- Briefly and gently spin down samples
+- Briefly and gently spin down [`samples`]
 
 ### Step 4. Post-tagmentation cleanup
 
@@ -126,7 +130,7 @@ Deck configuration:
 
 By hand:
 
-- Quickly unload the deck and proceed to the next step. Samples should be in 20uL of TWB.
+- Quickly unload the deck and proceed to the next step. [`samples`] should be in 20uL of TWB.
 
 ### Step 5. PCR
 
@@ -144,11 +148,13 @@ Deck configuration:
 | **1** [`HHS`] | **5** [`tips`] 300 uL |
 | **2** [`magnet`] | **6** [`tips`] 50 uL |
 | **3** [`dist plate`] Axygen PCR | **7** [`PCR plate`] barcode primers |
-| **4** [`samples`] Samples in TWB | **8** [`1.5uL rack`] TWB in [`5A`] |
+| **4** [`samples`] Samples in TWB | **8** [`1.5uL rack`] PCRMM in [`5A`] |
 
 By hand:
 
-- Check wells for even-ness. If there are any visibly low wells, top up with remaining PCRMM.
+- Remove [`dist plate`] [`samples`] from deck
+- Add 2 uL of `barcode primers` to corresponding wells of [`samples`]. Make sure the index set used has been noted down.
+- Add 8 uL of PCRMM from [`dist plate`] `COL 3` to all wells of [`samples`]. Mix 10× with pipette.
 - Seal plate
 - Put samples in thermocycler, run `PCR 6 cycles` program
 - Briefly and gently spin down to collect liquid. Do not unseal until the very beginning of `Step 6b`.
@@ -177,7 +183,7 @@ Deck configuration:
 By hand:
 
 - Don’t remove plate EP1, as it’s needed for `Step 6b`.
-- Save [`dist plate`] for the manual pipetting steps at the beginning of `Step 6`.
+- Save [`dist plate`] for the manual pipetting steps at the beginning of `Step 6`. Column 6 has SPB/IPB and Column 7 has water.
 
 ### Step 6b. Post-PCR size selection
 
