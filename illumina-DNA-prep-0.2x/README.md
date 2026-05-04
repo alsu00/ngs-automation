@@ -224,3 +224,20 @@ Deck configuration:
 Unfortunately, it’s difficult to effectively elute library off beads and to remove the eluate without aspirating some of the beads. We will perform quantification and pooling without isolating library off beads, then remove beads from the pooled libraries later.
 
 ## [SAFE STOPPING POINT]
+
+### Step 8: library pooling
+
+By hand:
+
+- Prepare a Hamilton Small Tube rack with 8 LoBind tubes from A1-A6 and B1-B2.
+- Run script `python scripts/library_pooling.py {PLATE}-ILLUM_QubitHS.csv` to generate hit picking files for the Hamilton ML Prep: `{PLATE}-ILLUM_LibraryPools.csv`
+
+Deck configuration:
+
+| Pos 1-4 | Pos 5-8 |
+| --- | --- |
+| **1** [`HHS`] | **5** [`empty`] |
+| **2** [`empty`] | **6** [`empty`] |
+| **3** [`tips`] | **7** [`tips`] 50 uL |
+| **4** [`1.5mL rack`] with `8` empty LoBinds  | **8** [`PCR plate`] EP2 Axygen w/samples |
+
