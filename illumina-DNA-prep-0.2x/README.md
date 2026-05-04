@@ -201,7 +201,7 @@ Deck configuration:
 | **1** [`HHS`] | **5** [`empty`] |
 | **2** [`magnet`] | **6** [`tips`] 50 uL |
 | **3** [`tips`] 50 uL | **7** [`PCR plate`] EP1 Axygen |
-| **4** [`PCR plate`] post-PCR samples | **8** [`PCR plate`] EP2 Axygen |
+| **4** [`PCR plate`] post-PCR samples | **8** [`PCR plate`] EP2 LoBind |
 
 Proceed quickly to the next step.
 
@@ -219,7 +219,7 @@ Deck configuration:
 | **1** [`HHS`] | **5** [`tips`] 300 uL |
 | **2** [`magnet`] | **6** [`tips`] 50 uL |
 | **3** [`tips`] 50 uL | **7** [`tips`] 50 uL |
-| **4** [`60mL rack`] 80% etoh in [`3`], RSB in [`5`]  | **8** [`PCR plate`] EP2 Axygen |
+| **4** [`60mL rack`] 80% etoh in [`3`], RSB in [`5`]  | **8** [`PCR plate`] EP2 LoBind |
 
 Unfortunately, it’s difficult to effectively elute library off beads and to remove the eluate without aspirating some of the beads. We will perform quantification and pooling without isolating library off beads, then remove beads from the pooled libraries later.
 
@@ -239,5 +239,5 @@ Deck configuration:
 | **1** [`HHS`] | **5** [`empty`] |
 | **2** [`empty`] | **6** [`empty`] |
 | **3** [`tips`] | **7** [`tips`] 50 uL |
-| **4** [`1.5mL rack`] with `8` empty LoBinds  | **8** [`PCR plate`] EP2 Axygen w/samples |
+| **4** [`1.5mL rack`] with `8` empty LoBinds  | **8** [`PCR plate`] EP2 LoBind w/samples |
 
